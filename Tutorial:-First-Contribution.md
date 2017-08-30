@@ -6,7 +6,7 @@
   - [Time Required](#time-required)
   - [Technical Pre-requisites](#technical-pre-requisites)
   - [Summary](#summary)
-- [Terms](#terms)
+  - [Terms](#terms)
   - [Additional Notes](#additional-notes)
 - [Cloning, building and testing this package](#cloning-building-and-testing-this-package)
 - [Writing an Encouragement](#writing-an-encouragement)
@@ -39,7 +39,7 @@ The goal of this tutorial is to walk through the ideal contribution procedure fo
 3. Write a function
 4. Commit and push your code to a new branch
 5. Submit a pull request to master
-## Terms
+### Terms
 By the end of the tutorial, you should know the following terms:
 * Continuous Integration - specifically TravisCI
 * Code coverage - specifically CodeCov
