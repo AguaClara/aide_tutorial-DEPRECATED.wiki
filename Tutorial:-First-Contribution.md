@@ -1,14 +1,17 @@
 # Learning Objectives
 
+## Time Required
+This tutorial is designed to take about an hour. However, this can vary greatly depending on how much you read in the linked docs, how much you play around with the various tools, and how much prior coding experience you have. 
+
 ## Technical Pre-requisites
 * git installed (either Desktop or git bash)
 * Anaconda3 installed
 
 ## Summary
-The goal of this tutorial is to walk through the ideal contribution procedure for any code contribution. In summary, you will:
+The goal of this tutorial is to walk through the ideal contribution procedure for any code contribution and to introduce some coding best practices. In summary, you will:
 1. Clone and setup this repo on your computer
-2. Write a test case for your new functions
-3. Write two functions
+2. Write a test case for your new function
+3. Write a function
 4. Commit and push your code to a new branch
 5. Submit a pull request to master
 ## Terms
@@ -17,9 +20,12 @@ By the end of the tutorial, you should know the following terms:
 * Code coverage - specifically CodeCov
 * GitHub/Git branches, issues, pull requests, cloning, committing
 * Virtual Environments
+* Test Driven Development (TDD)
+
 ## Additional Notes
 * When possible, I review and link to other documents that are already written. My goal is to reduce replication and to keep this document short and manageable. Use these links to learn more!
 * If you have an issue with these instructions, PLEASE write an issue, and we'll get right on it.
+* Throughout your AIDE contribution future, please use this tutorial as a reference for contribution features.
 
 # Cloning, building and testing this package
 Well-documented code bases will always have a README in the root directory. This is your starting point for downloading, running and contributing to the package. Likewise, aide_tutorial has a README in the top level. You will be contributing code, so follow the contributing instructions! Once the tests run and pass, it's time to start writing code. 
@@ -31,19 +37,40 @@ from aide_tutorial import encouragements as enc
 enc.ethan92429()
 ```
 And see what comes out. 
+
 ## Writing the Test
 The first step of any development is to write your test case. If you're wondering why, read about [Test Driven Development (TDD)](https://en.wikipedia.org/wiki/Test-driven_development) (in summary, it makes you a better and faster programmer). As you might be thinking, in order to write the test, you need to plan what the function will do - specifically what the parameters are and what it will return. Let's plan.
 
 ### Planning Your Function (Establishing Function Specifications)
-Feel free to write your function to do whatever you like - from printing [ASCII Art](ttps://www.google.com/search?q=ASCII+art) to opening your favorite picture, to playing a song. Just make sure it is encouraging.
+Feel free to write your function to do whatever you like - from printing [ASCII Art](ttps://www.google.com/search?q=ASCII+art) to opening your favorite picture, to playing a song. Just make sure it is encouraging, perhaps not this cat...
+
+    Zzzzz  |\      _,,,--,,_        +-----------------------------+
+           /,`.-'`'   ._  \-;;,_    | Why is there always a cat   |
+          |,4-  ) )_   .;.(  `'-'   | on whatever you're editing? |
+         '---''(_/._)-'(_\_)        +-----------------------------+
 
 ### Writing and Running the Test
-The test will be a subtest in the aide_tutorial/tests/encouragements.py file. I chose to write a simple statement to my console, but I didn't know how to test the console's print output. Luckily, someone already had posted the [answer.](https://stackoverflow.com/questions/33767627/how-to-write-a-unittest-for-console-print) I decided to simply test to make sure my encouragement hadn't changed from the function to the output. Maybe this seems silly, but consider that by running the test, we also ensure that our library and the StringIO and sys library are all functioning correctly on a basic level. Such simple tests can be tremendously helpful in diagnosing new installs. [Here is more out writing great test cases.](http://docs.python-guide.org/en/latest/writing/tests/) When you finish making the test, you should run the tests again, and make sure your test is failing. This is part of a particular practice in TDD known as [Red-Green-Refactor](http://www.jamesshore.com/Blog/Red-Green-Refactor.html).
+The test will be a subtest in the aide_tutorial/tests/encouragements.py file. I included a test_TODO subtest that you can copy and then change to match your particular encouragement. All of your code should live within your copied test_TODO function.  [Here is more about writing great test cases.](http://docs.python-guide.org/en/latest/writing/tests/) When you finish making the test, you should run the tests again, and make sure your test is failing. This is part of a particular practice in TDD known as [Red-Green-Refactor](http://www.jamesshore.com/Blog/Red-Green-Refactor.html).
+
+**Example:**
+
+For my encouragement, I chose to write a simple statement to my console, but I didn't know how to test the console's print output. Luckily, someone already had posted the [answer.](https://stackoverflow.com/questions/33767627/how-to-write-a-unittest-for-console-print) I decided to test my encouragement printout hadn't changed from the function to the output. Maybe this seems silly, but consider that by running the test, we also ensure that our library and the StringIO and sys library are all functioning correctly on a basic level. Such simple tests can be tremendously helpful in diagnosing new installs. By writing the test, I also learned that the print function automatically appends a new line (\n).
 
 ## Writing the Function
-Now that 
+Now that your tests are failing, you have to write something that can satisfy them. Your encouragement function should be called <your_username>() such that to run the encouragement, one could type:
+```
+aide_tutorial.encouragements.<your_username>
+```
+Like you did for your test, please copy the TODO function in encouragements and make it your own, leaving the original TODO function at the end of the encouragements.py file. The final step is to ensure your tests now pass. You might have to change the function and/or the test case to get the case to pass
 
-You'll contribute right to the 
+## Documentation
+Now, make sure to document your code with doc strings. If you do this properly, your documented function declaration will eventually show up here. 
 
-# The First Equation
-# The First
+## Pushing to Git
+Once you're satisfied with your code, your tests pass, and you're feeling encouraged, it's time to submit the code. 
+
+In summary, AIDE uses a feature-branch -> version-branch -> master-branch progression. This means that first something (a feature or a hotfix) is introduced into a new branch. Only when the author is convinced that the feature is ready to integrate into the next version of production code, they submit a pull request to the next version branch. When AIDE is ready to deliver the next version of production code, the administrators will submit the version branch for a merge, and only after extensive testing and review, will merge into the master branch and update the various other code distribution avenues. For complete details, see the wiki page: "Tutorial: Shipping Out Production" 
+
+For this tutorial, you will just need to push your code to the encouragements feature branch. To do this, you'll need to ensure you're on the encouragements branch. If `git status` reveals you are on master, switch with:
+
+add the changes in encouragements.py and test_encouragements.py to your git, commit, and push. 
