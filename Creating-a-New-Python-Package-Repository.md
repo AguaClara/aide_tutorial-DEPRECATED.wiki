@@ -80,5 +80,10 @@ Once your development dependencies are install you can run your library's unit t
 python setup.py test
 ```
 Now continue following the python-lib-generator from [here](https://gitlab.com/hyper-expanse/generator-python-lib/blob/master/README.md#L79)
+# Auto Documentation
+You'll want to install Sphinx. Do this my running:
+```
+sphinx-quickstart
+```
 # Final Test
 Once your confident all the tests have passed, make a new v0.0.0 branch and push your first commit to this branch. Check that travisCI and CodeCov have started testing and analyzing, respectively. 
