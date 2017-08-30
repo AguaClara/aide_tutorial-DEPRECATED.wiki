@@ -7,14 +7,14 @@
 ## Summary
 The goal of this tutorial is to walk through the ideal contribution procedure for any code contribution. In summary, you will:
 1. Clone and setup this repo on your computer
-2. Write a test case for your new function
+2. Write a test case for your new functions
 3. Write two functions
 4. Commit and push your code to a new branch
 5. Submit a pull request to master
 ## Terms
 By the end of the tutorial, you should know the following terms:
-* Continuous Integration TravisCI
-* Code coverage CodeCov
+* Continuous Integration - specifically TravisCI
+* Code coverage - specifically CodeCov
 * GitHub/Git branches, issues, pull requests, cloning, committing
 * Virtual Environments
 ## Additional Notes
