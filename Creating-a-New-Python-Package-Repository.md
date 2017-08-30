@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Setup the Git Repo](#setup-the-git-repo)
+- [Scaffold the Folder Structure](#scaffold-the-folder-structure)
+- [Change GitLab to GitHub](#change-gitlab-to-github)
+- [Ensure CodeCov and Travis-CI know about your repo and you're authorized to push](#ensure-codecov-and-travis-ci-know-about-your-repo-and-youre-authorized-to-push)
+  - [CodeCov](#codecov)
+  - [TravisCI](#travisci)
+- [Create virtual environment](#create-virtual-environment)
+- [Final Test](#final-test)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Setup the Git Repo
 Make a new repo under the desired organization and clone into that repo on your own machine. Now cd into the repo for the next step. 
 

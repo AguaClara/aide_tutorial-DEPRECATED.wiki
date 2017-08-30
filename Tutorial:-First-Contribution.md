@@ -1,3 +1,26 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Learning Objectives](#learning-objectives)
+  - [Time Required](#time-required)
+  - [Technical Pre-requisites](#technical-pre-requisites)
+  - [Summary](#summary)
+- [Terms](#terms)
+  - [Additional Notes](#additional-notes)
+- [Cloning, building and testing this package](#cloning-building-and-testing-this-package)
+- [Writing an Encouragement](#writing-an-encouragement)
+  - [Writing the Test](#writing-the-test)
+    - [Planning Your Function (Establishing Function Specifications)](#planning-your-function-establishing-function-specifications)
+    - [Writing and Running the Test](#writing-and-running-the-test)
+  - [Writing the Function](#writing-the-function)
+- [Documentation](#documentation)
+- [Pushing to Git](#pushing-to-git)
+- [TravisCI and CodeCov](#travisci-and-codecov)
+- [Conclusion](#conclusion)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 ## Learning Objectives
