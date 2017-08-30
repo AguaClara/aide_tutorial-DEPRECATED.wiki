@@ -1,13 +1,15 @@
-# Learning Objectives
 
-## Time Required
+
+## Learning Objectives
+
+### Time Required
 This tutorial is designed to take about an hour. However, this can vary greatly depending on how much you read in the linked docs, how much you play around with the various tools, and how much prior coding experience you have. 
 
-## Technical Pre-requisites
+### Technical Pre-requisites
 * git installed (either Desktop or git bash)
 * Anaconda3 installed
 
-## Summary
+### Summary
 The goal of this tutorial is to walk through the ideal contribution procedure for any code contribution and to introduce some coding best practices. In summary, you will:
 1. Clone and setup this repo on your computer
 2. Write a test case for your new function
@@ -22,15 +24,15 @@ By the end of the tutorial, you should know the following terms:
 * Virtual Environments
 * Test Driven Development (TDD)
 
-## Additional Notes
+### Additional Notes
 * When possible, I review and link to other documents that are already written. My goal is to reduce replication and to keep this document short and manageable. Use these links to learn more!
 * If you have an issue with these instructions, PLEASE write an issue, and we'll get right on it.
 * Throughout your AIDE contribution future, please use this tutorial as a reference for contribution features.
 
-# Cloning, building and testing this package
+## Cloning, building and testing this package
 Well-documented code bases will always have a README in the root directory. This is your starting point for downloading, running and contributing to the package. Likewise, aide_tutorial has a README in the top level. You will be contributing code, so follow the contributing instructions! Once the tests run and pass, it's time to start writing code. 
 
-# Writing an Encouragement
+## Writing an Encouragement
 Now it's time to write your first encouragement statement! Writing code can be frustrating and the days can seem to take forever. In moments where all seems lost, a piece of encouragement from your past self can be just the ticket to get you over the hump. If you're feeling down now, you should run my piece of encouragement by running the following in your python terminal to import the encouragements submodule and run the function I made: 
 ```
 from aide_tutorial import encouragements as enc
@@ -38,10 +40,10 @@ enc.ethan92429()
 ```
 And see what comes out. 
 
-## Writing the Test
+### Writing the Test
 The first step of any development is to write your test case. If you're wondering why, read about [Test Driven Development (TDD)](https://en.wikipedia.org/wiki/Test-driven_development) (in summary, it makes you a better and faster programmer). As you might be thinking, in order to write the test, you need to plan what the function will do - specifically what the parameters are and what it will return. Let's plan.
 
-### Planning Your Function (Establishing Function Specifications)
+#### Planning Your Function (Establishing Function Specifications)
 Feel free to write your function to do whatever you like - from printing [ASCII Art](ttps://www.google.com/search?q=ASCII+art) to opening your favorite picture, to playing a song. Just make sure it is encouraging, perhaps not this cat...
 
     Zzzzz  |\      _,,,--,,_        +-----------------------------+
@@ -49,14 +51,14 @@ Feel free to write your function to do whatever you like - from printing [ASCII 
           |,4-  ) )_   .;.(  `'-'   | on whatever you're editing? |
          '---''(_/._)-'(_\_)        +-----------------------------+
 
-### Writing and Running the Test
+#### Writing and Running the Test
 The test will be a subtest in the aide_tutorial/tests/encouragements.py file. I included a test_TODO subtest that you can copy and then change to match your particular encouragement. All of your code should live within your copied test_TODO function.  [Here is more about writing great test cases.](http://docs.python-guide.org/en/latest/writing/tests/) When you finish making the test, you should run the tests again, and make sure your test is failing. This is part of a particular practice in TDD known as [Red-Green-Refactor](http://www.jamesshore.com/Blog/Red-Green-Refactor.html).
 
 **Example:**
 
 For my encouragement, I chose to write a simple statement to my console, but I didn't know how to test the console's print output. Luckily, someone already had posted the [answer.](https://stackoverflow.com/questions/33767627/how-to-write-a-unittest-for-console-print) I decided to test my encouragement printout hadn't changed from the function to the output. Maybe this seems silly, but consider that by running the test, we also ensure that our library and the StringIO and sys library are all functioning correctly on a basic level. Such simple tests can be tremendously helpful in diagnosing new installs. By writing the test, I also learned that the print function automatically appends a new line (\n).
 
-## Writing the Function
+### Writing the Function
 Now that your tests are failing, you have to write something that can satisfy them. Your encouragement function should be called <your_username>() such that to run the encouragement, one could type:
 ```
 aide_tutorial.encouragements.<your_username>
@@ -69,8 +71,75 @@ Now, make sure to document your code with doc strings. If you do this properly, 
 ## Pushing to Git
 Once you're satisfied with your code, your tests pass, and you're feeling encouraged, it's time to submit the code. 
 
-In summary, AIDE uses a feature-branch -> version-branch -> master-branch progression. This means that first something (a feature or a hotfix) is introduced into a new branch. Only when the author is convinced that the feature is ready to integrate into the next version of production code, they submit a pull request to the next version branch. When AIDE is ready to deliver the next version of production code, the administrators will submit the version branch for a merge, and only after extensive testing and review, will merge into the master branch and update the various other code distribution avenues. For complete details, see the wiki page: "Tutorial: Shipping Out Production" 
+In summary, AIDE uses a feature-branch -> version-branch -> master-branch progression. It is a slightly simpler version of the Git branching strategy recommended [here.](http://nvie.com/posts/a-successful-git-branching-model/) This means that first something (a feature or a hotfix) is introduced into a new branch. Only when the author is convinced that the feature is ready to integrate into the next version of production code, they submit a pull request to the next version branch. When AIDE is ready to deliver the next version of production code, the administrators will submit the version branch for a merge, and only after extensive testing and review, will merge into the master branch and update the various other code distribution avenues. For complete details, see the wiki page: "Tutorial: Shipping Out Production" 
 
-For this tutorial, you will just need to push your code to the encouragements feature branch. To do this, you'll need to ensure you're on the encouragements branch. If `git status` reveals you are on master, switch with:
+For this tutorial, you will just need to push your code to the encouragements feature branch. To do this, you'll need to ensure you're on the encouragements branch. If `git status` reveals you are on master, switch to encouragements with:
+```
+git checkout encouragements
+```
+Now add encouragements.py and test_encouragements.py to git, commit, and push:
+```
+git add aide_tutorial/encouragements.py tests/test_encouragements.py
+git commit -m "my commit message"
+git push
+```
+If you are new to Git, this may be a bit overwhelming. Please ask for help in issues and we'll respond quickly. A good starting point for a high-level understanding of Git is [here.](https://www.sbf5.com/~cduan/technical/git/) Its quite possible that someone else has updated the remote version of the encouragements branch and git will ask you to pull the new version. If this is the case, you might have to [resolve a merge conflict.](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/)
 
-add the changes in encouragements.py and test_encouragements.py to your git, commit, and push. 
+## TravisCI and CodeCov
+Once you push to the encouragements branch, you should be able to check up on whether the build passed and if the tests fully cover aide_tutorial in [TravisCI](https://travis-ci.org/AguaClara/aide_tutorial/branches) and [CodeCov,](https://codecov.io/gh/AguaClara/aide_tutorial/branches) respectively. 
+
+**TravisCI** builds your package and runs the test cases in many different environments to make sure that your build will work wherever it needs to, across multiple systems. If all the builds pass, it is highly likely your code will work in many different systems, and signifies to the code reviewers that nothing is broken. 
+
+**CodeCov** ensures that all functions and classes are fully covered by your unittests. CodeCov enforces that we are practicing good test driven development. 
+
+If both TravisCI and CodeCov suggest the updated encouragements branch is passing and covered, you've successfully completed the tutorial! 
+
+## Conclusion
+Although the process to submit production code can seem long and arduous, it is necessary to maintain code quality. After a few contributions, I'm hoping you'll come to appreciate the various checks and safeguards that a development strategy like this imposes. If you have any recommendations, errors or comments about this tutorial, please write an issue in the aide_tutorial issues tracker. Now, have some cake from Susie.
+
+         *                                             *
+                                               *
+                    *
+                                  *
+                                                            *
+         *
+                                                  *
+             *
+                           *             *
+                                                     *
+      *                                                               *
+               *
+                               (             )
+                       )      (*)           (*)      (
+              *       (*)      |             |      (*)
+                       |      |~|           |~|      |          *
+                      |~|     | |           | |     |~|
+                      | |     | |           | |     | |
+                     ,| |a@@@@| |@@@@@@@@@@@| |@@@@a| |.
+                .,a@@@| |@@@@@| |@@@@@@@@@@@| |@@@@@| |@@@@a,.
+              ,a@@@@@@| |@@@@@@@@@@@@.@@@@@@@@@@@@@@| |@@@@@@@a,
+             a@@@@@@@@@@@@@@@@@@@@@' . `@@@@@@@@@@@@@@@@@@@@@@@@a
+             ;`@@@@@@@@@@@@@@@@@@'   .   `@@@@@@@@@@@@@@@@@@@@@';
+             ;@@@`@@@@@@@@@@@@@'     .     `@@@@@@@@@@@@@@@@'@@@;
+             ;@@@;,.aaaaaaaaaa       .       aaaaa,,aaaaaaa,;@@@;
+             ;;@;;;;@@@@@@@@;@      @.@      ;@@@;;;@@@@@@;;;;@@;
+             ;;;;;;;@@@@;@@;;@    @@ . @@    ;;@;;;;@@;@@@;;;;;;;
+             ;;;;;;;;@@;;;;;;;  @@   .   @@  ;;;;;;;;;;;@@;;;;@;;
+             ;;;;;;;;;;;;;;;;;@@     .     @@;;;;;;;;;;;;;;;;@@@;
+         ,%%%;;;;;;;;@;;;;;;;;       .       ;;;;;;;;;;;;;;;;@@;;%%%,
+      .%%%%%%;;;;;;;@@;;;;;;;;     ,%%%,     ;;;;;;;;;;;;;;;;;;;;%%%%%%,
+     .%%%%%%%;;;;;;;@@;;;;;;;;   ,%%%%%%%,   ;;;;;;;;;;;;;;;;;;;;%%%%%%%,
+     %%%%%%%%`;;;;;;;;;;;;;;;;  %%%%%%%%%%%  ;;;;;;;;;;;;;;;;;;;'%%%%%%%%
+     %%%%%%%%%%%%`;;;;;;;;;;;;,%%%%%%%%%%%%%,;;;;;;;;;;;;;;;'%%%%%%%%%%%%
+     `%%%%%%%%%%%%%%%%%,,,,,,,%%%%%%%%%%%%%%%,,,,,,,%%%%%%%%%%%%%%%%%%%%'
+       `%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%'
+           `%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%'
+                  """"""""""""""`,,,,,,,,,'"""""""""""""""""
+                                 `%%%%%%%'
+                                  `%%%%%'
+                                    %%%     Susie Oviatt
+                                   %%%%%
+                                .,%%%%%%%,.
+                           ,%%%%%%%%%%%%%%%%%%%,
+
+
