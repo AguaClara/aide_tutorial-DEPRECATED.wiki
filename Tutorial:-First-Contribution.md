@@ -57,7 +57,6 @@ Well-documented code bases will always have a README in the root directory. This
 ```
 python setup.py install
 ```
-Now it's time to start writing code. 
 
 ## Writing an Encouragement
 Now it's time to write your first encouragement function! Writing code can be frustrating and the days can seem to take forever. In moments when all seems lost, a piece of encouragement from your past self can be just the ticket to get you over the hump. If you're feeling down now, you should run my piece of encouragement by running the following in your python terminal to import the encouragements submodule and run the function ethan92429:
