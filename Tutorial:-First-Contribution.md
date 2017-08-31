@@ -89,7 +89,15 @@ aide_tutorial.encouragements.<your_username>
 Like you did for your test, please copy the TODO function in encouragements and make it your own, leaving the original TODO function at the end of the encouragements.py file. The final step is to ensure your tests now pass. You might have to change the function and/or the test case to get the case to pass
 
 ## Documentation
-Now, make sure to document your code with doc strings. If you do this properly, your documented function declaration will eventually show up here. 
+Now, make sure to document your code with doc strings. If you do this properly, your documented function declaration will eventually show up [here](http://aide-tutorial.readthedocs.io/en/stable/aide_tutorial.html#aide_tutorial.encouragements) when merged into master. Doc strings are special comments that our automatic documenting engine (Sphinx) can sense and turn into smart documentation. They drastically reduce state duplication (copy and pasting) and this step gets triggered when a build is pushed to master. The doc string is delineated by triple double quotes surrounding a comment directly after the function declaration. Here is an example doc string for a *funky* function.
+```
+import numpy as np
+def funky(a,b):
+    """
+    Returns a random number in the funky range (between a and b)
+    """
+    return a+np.rand()*(b-a)
+```
 
 ## Pushing to Git
 Once you're satisfied with your code, your tests pass, and you're feeling encouraged, it's time to submit the code. 
