@@ -70,7 +70,7 @@ And see what comes out.
 The first step of any code development is to write your test case. If you're wondering why, read about [Test Driven Development (TDD)](https://en.wikipedia.org/wiki/Test-driven_development) (in summary, it makes you a better and faster programmer). As you might be thinking, in order to write the test, you need to plan what the function will do - specifically what the parameters are and what it will return. Let's plan.
 
 #### Planning Your Function (Establishing Function Specifications)
-Feel free to write your function to do whatever you like - from printing [ASCII Art](ttps://www.google.com/search?q=ASCII+art) to opening your favorite picture, to playing a song. Just make sure it is encouraging, perhaps not this cat...
+Feel free to write your function to do whatever you like - from printing [ASCII Art](ttps://www.google.com/search?q=ASCII+art) to opening your favorite picture, to playing a song. Just make sure it is encouraging, perhaps not like this cat...
 
     Zzzzz  |\      _,,,--,,_        +-----------------------------+
            /,`.-'`'   ._  \-;;,_    | Why is there always a cat   |
@@ -78,7 +78,7 @@ Feel free to write your function to do whatever you like - from printing [ASCII 
          '---''(_/._)-'(_\_)        +-----------------------------+
 
 #### Writing and Running the Test
-The test will be a subtest in the aide_tutorial/tests/encouragements.py file. I included a test_TODO subtest that you can copy and then change to match your particular encouragement. All of your code should live within your copied test_TODO function.  [Here is more about writing great test cases.](http://docs.python-guide.org/en/latest/writing/tests/) When you finish making the test, you should run the tests again, and make sure your test is failing. This is part of a particular practice in TDD known as [Red-Green-Refactor](http://www.jamesshore.com/Blog/Red-Green-Refactor.html).
+The test will be a subtest in the aide_tutorial/tests/encouragements.py file, so you'll need to open that file with your favorite IDE. I included a test_TODO subtest that you can copy and then change to match your particular encouragement. All of your code should live within your copied test_TODO function.  [Here is more about writing great test cases.](http://docs.python-guide.org/en/latest/writing/tests/) When you finish making the test, you should run the tests again, and make sure your test is failing. This is part of a particular practice in TDD known as [Red-Green-Refactor](http://www.jamesshore.com/Blog/Red-Green-Refactor.html).
 
 **Example:**
 
@@ -89,7 +89,7 @@ Now that your tests are failing, you have to write something that can satisfy th
 ```
 aide_tutorial.encouragements.<your_username>
 ```
-Like you did for your test, please copy the TODO function in encouragements and make it your own, leaving the original TODO function at the end of the encouragements.py file. The final step is to ensure your tests now pass. You might have to change the function and/or the test case to get the case to pass
+Like you did for your test, please copy the TODO function in encouragements and make it your own, leaving the original TODO function at the end of the encouragements.py file. The final step is to ensure your tests now pass. You might have to change the function and/or the test case to get the case to pass.
 
 ## Documentation
 Now, make sure to document your code with doc strings. If you do this properly, your documented function declaration will eventually show up [here](http://aide-tutorial.readthedocs.io/en/stable/aide_tutorial.html#aide_tutorial.encouragements) when merged into master. Doc strings are special comments that our automatic documenting engine (Sphinx) can sense and turn into smart documentation. They drastically reduce state duplication (copy and pasting) and this step gets triggered when a build is pushed to master. The doc string is delineated by triple double quotes surrounding a comment directly after the function declaration. Here is an example doc string for a *funky* function.
@@ -99,7 +99,7 @@ def funky(a,b):
     """
     Returns a random number in the funky range (between a and b)
     """
-    return a+np.rand()*(b-a)
+    return a+np.random.rand()*(b-a)
 ```
 
 ## Pushing to Git
