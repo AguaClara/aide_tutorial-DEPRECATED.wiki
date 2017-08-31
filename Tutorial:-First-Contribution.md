@@ -70,7 +70,7 @@ And see what comes out.
 The first step of any code development is to write your test case. If you're wondering why, read about [Test Driven Development (TDD)](https://en.wikipedia.org/wiki/Test-driven_development) (in summary, it makes you a better and faster programmer). As you might be thinking, in order to write the test, you need to plan what the function will do - specifically what the parameters are and what it will return. Let's plan.
 
 #### Planning Your Function (Establishing Function Specifications)
-Feel free to write your function to do whatever you like - from printing [ASCII Art](ttps://www.google.com/search?q=ASCII+art) to opening your favorite picture, to playing a song. Just make sure it is encouraging, perhaps not like this cat...
+Feel free to write your function to print whatever you like - from printing [ASCII Art](ttps://www.google.com/search?q=ASCII+art) to your favorite quote. It should be a simple function that is easy to test. Just make sure it is encouraging, perhaps not like this cat...
 
     Zzzzz  |\      _,,,--,,_        +-----------------------------+
            /,`.-'`'   ._  \-;;,_    | Why is there always a cat   |
