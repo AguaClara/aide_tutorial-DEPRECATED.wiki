@@ -53,7 +53,7 @@ By the end of the tutorial, you should have an understanding of how the followin
 * Throughout your AIDE contribution future, use this tutorial as a reference for contribution features.
 
 ## Cloning, building and testing this package
-Well-documented code bases will always have a README in the root directory. This is your starting point for downloading, running and contributing to the package. Likewise, aide_tutorial has a README in the top level. You will be contributing code, so follow the contributing instructions! Once the tests run and pass, it's time to start writing code. 
+Well-documented code bases will always have a README in the root directory. This is your starting point for downloading, running and contributing to the package. Likewise, aide_tutorial has a README in the top level. You will be contributing code, so follow the [contributing instructions!](https://github.com/AguaClara/aide_tutorial/blob/master/CONTRIBUTING.md) Once the tests run and pass, it's time to start writing code. 
 
 ## Writing an Encouragement
 Now it's time to write your first encouragement function! Writing code can be frustrating and the days can seem to take forever. In moments when all seems lost, a piece of encouragement from your past self can be just the ticket to get you over the hump. If you're feeling down now, you should run my piece of encouragement by running the following in your python terminal to import the encouragements submodule and run the function ethan92429:
