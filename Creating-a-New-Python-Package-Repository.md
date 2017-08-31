@@ -81,9 +81,28 @@ python setup.py test
 ```
 Now continue following the python-lib-generator from [here](https://gitlab.com/hyper-expanse/generator-python-lib/blob/master/README.md#L79)
 # Auto Documentation
-You'll want to install Sphinx. Do this my running:
+You'll want to install Sphinx into the repository (if you need to install sphinx onto your machine, go [here](http://www.sphinx-doc.org/stable/install.html).) Do this by running:
 ```
 sphinx-quickstart
 ```
+I recommend using AguaClara for the author name, and electing to use the following extensions:
+```
+extensions = [
+    'sphinx.ext.autodoc',
+    'sphinx.ext.doctest',
+    'sphinx.ext.intersphinx',
+    'sphinx.ext.todo',
+    'sphinx.ext.coverage',
+    'sphinx.ext.imgmath',
+    'sphinx.ext.ifconfig',
+    'sphinx.ext.viewcode',
+]
+``` 
+Other than that, I use all the default values in sphinx-quickstart. To auto-generate documentation for all modules and submodules, go to the root directory and run:
+```
+sphinx-apidoc -o docs/ <your_inner_package_directory>
+```
+Now you should see some additional rst files in your doc folder. Modify those as you see fit. To build the documentation locally, run the make file in docs with `make html` and sphinx will build your documentation. Note that when you push, ReadTheDocs will also use Sphinx to generate the same documentation [here.](http://aide-tutorial.readthedocs.io/)
+
 # Final Test
 Once your confident all the tests have passed, make a new v0.0.0 branch and push your first commit to this branch. Check that travisCI and CodeCov have started testing and analyzing, respectively. 
