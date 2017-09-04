@@ -50,16 +50,17 @@ By the end of the tutorial, you should have an understanding of how the followin
 ### Additional Notes
 * When possible, I review and link to other documents that are already written. My goal is to reduce replication and to keep this document short and manageable. Use these links to learn more!
 * If you have an issue with these instructions, PLEASE write an issue, and we'll get right on it.
-* Throughout your AIDE contribution future, use this tutorial as a reference for contribution features.
+* Throughout your AIDE contribution future, use this tutorial as a reference for contributing features and bug fixes.
 
 ## Cloning, building and testing this package
-Well-documented code bases will always have a README in the root directory. This is your starting point for downloading, running and contributing to the package. Likewise, aide_tutorial has a README in the top level. You will be contributing code, so follow the [contributing instructions!](https://github.com/AguaClara/aide_tutorial/blob/master/CONTRIBUTING.md) Once the tests run and pass, install the package to your system with:
+Well-documented code bases will always have a README in the root directory. This is your starting point for downloading, running and contributing to the package. Likewise, aide_tutorial has a README in the top level. You will be contributing code, so follow the [contributing instructions!](https://github.com/AguaClara/aide_tutorial/blob/master/CONTRIBUTING.md). Make sure to complete ALL of the instructions up to running the tests and make sure that the tests all pass (in the output of your terminal)! Once the tests run and pass, install the aide_tutorial package to your system with:
 ```
 python setup.py install
 ```
+This command creates a distribution and copies the distribution to your python site-packages directory. It will create a build/ folder in your downloaded repo. This folder should not be tracked in GitHub, as it does not contain source code. For more on setup.py, [visit here](https://docs.python.org/3/install/index.html).
 
 ## Writing an Encouragement
-Now it's time to write your first encouragement function! Writing code can be frustrating and the days can seem to take forever. In moments when all seems lost, a piece of encouragement from your past self can be just the ticket to get you over the hump. If you're feeling down now, you should run my piece of encouragement by running the following in your python terminal to import the encouragements submodule and run the function ethan92429:
+Now it's time to write your first encouragement function! Writing code can be frustrating and the days can seem to take forever. In moments when all seems lost, a piece of encouragement from your past self can be just the ticket to get you over the hump. You should first try to run my piece of encouragement by running the following in your python terminal to import the encouragements submodule and run the function ethan92429:
 ```
 from aide_tutorial import encouragements as enc
 enc.ethan92429()
@@ -80,6 +81,11 @@ Feel free to write your function to print whatever you like - from printing [ASC
 #### Writing and Running the Test
 The test will be a subtest in the aide_tutorial/tests/encouragements.py file, so you'll need to open that file with your favorite IDE. I included a test_TODO subtest that you can copy and then change to match your particular encouragement. All of your code should live within your copied test_TODO function.  [Here is more about writing great test cases.](http://docs.python-guide.org/en/latest/writing/tests/) When you finish making the test, you should run the tests again, and make sure your test is failing. This is part of a particular practice in TDD known as [Red-Green-Refactor](http://www.jamesshore.com/Blog/Red-Green-Refactor.html).
 
+To run only your specific test, use the following command (run from the repo root directory):
+```
+python tests/test_encouragements.py TestEncouragements.<your subtest name, for instance, ethan92429>
+```
+
 **Example:**
 
 For my encouragement, I chose to write a simple statement to my console, but I didn't know how to test the console's print output. Luckily, someone already had posted the [answer.](https://stackoverflow.com/questions/33767627/how-to-write-a-unittest-for-console-print) I decided to test my encouragement printout hadn't changed from the function to the output. Maybe this seems silly, but consider that by running the test, we also ensure that our library and the StringIO and sys library are all functioning correctly on a basic level. Such simple tests can be tremendously helpful in diagnosing new installs. By writing the test, I also learned that the print function automatically appends a new line (\n).
@@ -89,7 +95,7 @@ Now that your tests are failing, you have to write something that can satisfy th
 ```
 aide_tutorial.encouragements.<your_username>
 ```
-Like you did for your test, please copy the TODO function in encouragements and make it your own, leaving the original TODO function at the end of the encouragements.py file. The final step is to ensure your tests now pass. You might have to change the function and/or the test case to get the case to pass.
+Like you did for your test, please copy the TODO function in encouragements and make it your own, leaving the original TODO function at the end of the encouragements.py file. The final step is to ensure your tests now pass. You might have to change the function and/or the test case to get the test case to pass.
 
 ## Documentation
 Now, make sure to document your code with doc strings. If you do this properly, your documented function declaration will eventually show up [here](http://aide-tutorial.readthedocs.io/en/stable/aide_tutorial.html#aide_tutorial.encouragements) when merged into master. Doc strings are special comments that our automatic documenting engine (Sphinx) can sense and turn into smart documentation. They drastically reduce state duplication (copy and pasting) and this step gets triggered when a build is pushed to master. The doc string is delineated by triple double quotes surrounding a comment directly after the function declaration. Here is an example doc string for a *funky* function.
