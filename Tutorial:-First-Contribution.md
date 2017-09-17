@@ -59,6 +59,8 @@ python setup.py install
 ```
 This command creates a distribution and copies the distribution to your python site-packages directory. It will create a build/ folder in your downloaded repo. This folder should not be tracked in GitHub, as it does not contain source code. For more on setup.py, [visit here](https://docs.python.org/3/install/index.html).
 
+Lastly, you should checkout the branch that you plan to write your code in. The branch is called encouragements, and you can switch by typing `git checkout encouragements`
+
 ## Writing an Encouragement
 Now it's time to write your first encouragement function! Writing code can be frustrating and the days can seem to take forever. In moments when all seems lost, a piece of encouragement from your past self can be just the ticket to get you over the hump. You should first try to run my piece of encouragement by running the following in your python terminal to import the encouragements submodule and run the function ethan92429:
 ```
