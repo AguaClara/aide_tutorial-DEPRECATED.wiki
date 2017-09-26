@@ -18,4 +18,10 @@ In general, you should be 150% certain of what you are committing when you push 
 # Querying
 We will need to query the time data in order to get an idea of how much total time developers are spending on their projects. Glass provides a nice [guide](https://github.com/timeglass/glass/blob/master/docs/query.md) explaining all of their major query operations. 
 
-The one I imagine to be most useful is where we want to see how much time a developer has spent since a particular date. That can be done with: `git log --author=<developer-username> --since="aug 31" --pretty=%H | glass sum`. For more queries, check out the official guide. 
+The one I imagine to be most useful is where we want to see how much time a developer has spent since a particular date. That can be done with: 
+
+```sh
+git log --author=<developer-username> --since="aug 31" --pretty=%H | glass sum
+```
+
+For more queries, check out the official guide. 
