@@ -1,0 +1,1 @@
+![Modular Design Drawing](https://docs.google.com/drawings/d/e/2PACX-1vRs_fnePdOHCqbXo4BVuuvL--hdEJXDctjZGzOVoG31d8Hj3K5ifiGqrvBb8UUPQvvVUsgscWz2_V32/pub?w=2672&h=1932)

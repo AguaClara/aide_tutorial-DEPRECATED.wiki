@@ -29,8 +29,8 @@
 This tutorial is designed to take about an hour. However, this can vary greatly depending on how much you read in the linked docs, how much you play around with the various tools, and how much prior coding experience you have. 
 
 ### Technical Pre-requisites
-* git installed (either Desktop or git bash)
-* Anaconda3 installed
+* [git](https://desktop.github.com/) installed (either Desktop or git bash)
+* [Anaconda3](https://www.anaconda.com/download/) installed
 
 ### Summary
 The goal of this tutorial is to walk through the ideal contribution procedure for any code contribution and to introduce some coding best practices. In summary, you will:
@@ -38,9 +38,9 @@ The goal of this tutorial is to walk through the ideal contribution procedure fo
 2. Write a test case for your new function
 3. Write a function
 4. Commit and push your code to a new branch
-5. Submit a pull request to master
+
 ### Terms
-By the end of the tutorial, you should know the following terms:
+By the end of the tutorial, you should have an understanding of how the following terms fit into the AIDE development system:
 * Continuous Integration - specifically TravisCI
 * Code coverage - specifically CodeCov
 * GitHub/Git branches, issues, pull requests, cloning, committing
@@ -50,13 +50,19 @@ By the end of the tutorial, you should know the following terms:
 ### Additional Notes
 * When possible, I review and link to other documents that are already written. My goal is to reduce replication and to keep this document short and manageable. Use these links to learn more!
 * If you have an issue with these instructions, PLEASE write an issue, and we'll get right on it.
-* Throughout your AIDE contribution future, please use this tutorial as a reference for contribution features.
+* Throughout your AIDE contribution future, use this tutorial as a reference for contributing features and bug fixes.
 
 ## Cloning, building and testing this package
-Well-documented code bases will always have a README in the root directory. This is your starting point for downloading, running and contributing to the package. Likewise, aide_tutorial has a README in the top level. You will be contributing code, so follow the contributing instructions! Once the tests run and pass, it's time to start writing code. 
+Well-documented code bases will always have a README in the root directory. This is your starting point for downloading, running and contributing to the package. Likewise, aide_tutorial has a README in the top level. You will be contributing code, so follow the [contributing instructions!](https://github.com/AguaClara/aide_tutorial/blob/master/CONTRIBUTING.md). Make sure to complete ALL of the instructions up to running the tests and make sure that the tests all pass (in the output of your terminal)! Once the tests run and pass, install the aide_tutorial package to your system with:
+```
+python setup.py install
+```
+This command creates a distribution and copies the distribution to your python site-packages directory. It will create a build/ folder in your downloaded repo. This folder should not be tracked in GitHub, as it does not contain source code. For more on setup.py, [visit here](https://docs.python.org/3/install/index.html).
+
+Lastly, you should checkout the branch that you plan to write your code in. The branch is called encouragements, and you can switch by typing `git checkout encouragements`
 
 ## Writing an Encouragement
-Now it's time to write your first encouragement statement! Writing code can be frustrating and the days can seem to take forever. In moments where all seems lost, a piece of encouragement from your past self can be just the ticket to get you over the hump. If you're feeling down now, you should run my piece of encouragement by running the following in your python terminal to import the encouragements submodule and run the function I made: 
+Now it's time to write your first encouragement function! Writing code can be frustrating and the days can seem to take forever. In moments when all seems lost, a piece of encouragement from your past self can be just the ticket to get you over the hump. You should first try to run my piece of encouragement by running the following in your python terminal to import the encouragements submodule and run the function ethan92429:
 ```
 from aide_tutorial import encouragements as enc
 enc.ethan92429()
@@ -64,18 +70,26 @@ enc.ethan92429()
 And see what comes out. 
 
 ### Writing the Test
-The first step of any development is to write your test case. If you're wondering why, read about [Test Driven Development (TDD)](https://en.wikipedia.org/wiki/Test-driven_development) (in summary, it makes you a better and faster programmer). As you might be thinking, in order to write the test, you need to plan what the function will do - specifically what the parameters are and what it will return. Let's plan.
+The first step of any code development is to write your test case. If you're wondering why, read about [Test Driven Development (TDD)](https://en.wikipedia.org/wiki/Test-driven_development) (in summary, it makes you a better and faster programmer). As you might be thinking, in order to write the test, you need to plan what the function will do - specifically what the parameters are and what it will return. Let's plan.
 
 #### Planning Your Function (Establishing Function Specifications)
-Feel free to write your function to do whatever you like - from printing [ASCII Art](ttps://www.google.com/search?q=ASCII+art) to opening your favorite picture, to playing a song. Just make sure it is encouraging, perhaps not this cat...
+Feel free to write your function to print whatever you like - from printing [ASCII Art](ttps://www.google.com/search?q=ASCII+art) to your favorite quote. It should be a simple function that is easy to test. Just make sure it is encouraging, perhaps not like this cat...
 
     Zzzzz  |\      _,,,--,,_        +-----------------------------+
            /,`.-'`'   ._  \-;;,_    | Why is there always a cat   |
           |,4-  ) )_   .;.(  `'-'   | on whatever you're editing? |
          '---''(_/._)-'(_\_)        +-----------------------------+
 
+#### Time-Tracking Setup
+The first thing you will need to do when working on AguaClara code is set up the tool that will be used to track the amount of time you spend working. For this, we will be using a tool called [glass](https://github.com/timeglass/glass) which requires minimal effort to set up and get started. [Download](https://github.com/timeglass/glass/releases/tag/v0.6.0) and install the tool based on your operating system type. Once that has happened, navigate to the `aide_tutorial` directory via the command line (i.e. the terminal for Mac/Linux users, and Git-Bash for Windows users). Run `glass init` in the directory to start glass. That's all you have to do! Now, your time spent working on a file will be included in your git commit messages. For further information on glass, check out our [extended guide](https://github.com/AguaClara/aide_tutorial/wiki/Tutorial:-Automated-Time-Tracking-via-Glass) and the [official](https://github.com/timeglass/glass) glass page.
+
 #### Writing and Running the Test
-The test will be a subtest in the aide_tutorial/tests/encouragements.py file. I included a test_TODO subtest that you can copy and then change to match your particular encouragement. All of your code should live within your copied test_TODO function.  [Here is more about writing great test cases.](http://docs.python-guide.org/en/latest/writing/tests/) When you finish making the test, you should run the tests again, and make sure your test is failing. This is part of a particular practice in TDD known as [Red-Green-Refactor](http://www.jamesshore.com/Blog/Red-Green-Refactor.html).
+The test will be a subtest in the aide_tutorial/tests/encouragements.py file, so you'll need to open that file with your favorite IDE. I included a test_TODO subtest that you can copy and then change to match your particular encouragement. All of your code should live within your copied test_TODO function.  [Here is more about writing great test cases.](http://docs.python-guide.org/en/latest/writing/tests/) When you finish making the test, you should run the tests again, and make sure your test is failing. This is part of a particular practice in TDD known as [Red-Green-Refactor](http://www.jamesshore.com/Blog/Red-Green-Refactor.html).
+
+To run only your specific test, use the following command (run from the repo root directory):
+```
+python tests/test_encouragements.py TestEncouragements.<your subtest name, for instance, ethan92429>
+```
 
 **Example:**
 
@@ -86,10 +100,18 @@ Now that your tests are failing, you have to write something that can satisfy th
 ```
 aide_tutorial.encouragements.<your_username>
 ```
-Like you did for your test, please copy the TODO function in encouragements and make it your own, leaving the original TODO function at the end of the encouragements.py file. The final step is to ensure your tests now pass. You might have to change the function and/or the test case to get the case to pass
+Like you did for your test, please copy the TODO function in encouragements and make it your own, leaving the original TODO function at the end of the encouragements.py file. The final step is to ensure your tests now pass. You might have to change the function and/or the test case to get the test case to pass.
 
 ## Documentation
-Now, make sure to document your code with doc strings. If you do this properly, your documented function declaration will eventually show up here. 
+Now, make sure to document your code with doc strings. If you do this properly, your documented function declaration will eventually show up [here](http://aide-tutorial.readthedocs.io/en/stable/aide_tutorial.html#aide_tutorial.encouragements) when merged into master. Doc strings are special comments that our automatic documenting engine (Sphinx) can sense and turn into smart documentation. They drastically reduce state duplication (copy and pasting) and this step gets triggered when a build is pushed to master. The doc string is delineated by triple double quotes surrounding a comment directly after the function declaration. Here is an example doc string for a *funky* function.
+```
+import numpy as np
+def funky(a,b):
+    """
+    Returns a random number in the funky range (between a and b)
+    """
+    return a+np.random.rand()*(b-a)
+```
 
 ## Pushing to Git
 Once you're satisfied with your code, your tests pass, and you're feeling encouraged, it's time to submit the code. 
