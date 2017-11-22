@@ -1,8 +1,5 @@
-# AguaClara Team Grading
-
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-- [AguaClara Team Grading](#aguaclara-team-grading)
 - [Mission](#mission)
 - [Grading Breakdown](#grading-breakdown)
 - [Sprint Meetings](#sprint-meetings)
