@@ -13,11 +13,11 @@
 	- [Final Presentation](#final-presentation)
 - [Individual Contribution](#individual-contribution)
 	- [Individual Reflections](#individual-reflections)
+	- [Check-ins](#check-ins)
 	- [Evaluations](#evaluations)
 		- [Grader Evaluation](#grader-evaluation)
 		- [Teammate Evaluation](#teammate-evaluation)
 		- [Results of Teammate Evaluation](#results-of-teammate-evaluation)
-	- [Check-ins](#check-ins)
 - [Conclusion](#conclusion)
 
 <!-- /TOC -->
@@ -66,11 +66,13 @@ these issues, the team can ask the grader for feedback and the grader can keep
 track of the day to day of the team.
 
 When each 2 week sprint is over, the team and the grader meet to reflect on the
-past two weeks. The following are example reflection questions:
+past two weeks. The meeting should address the specifics of tasks completed over the previous two weeks, from experimental design choices to task division choices to scheduling issues. The following show the wide range of potential meeting questions:
 
-* What went well?
-* What went poorly?
-* What to improve?
+* What were the results of <experiment_x>? How will that inform our next steps?
+* How many hours were you able to meet this week?
+* How have the tasks been divided? Have each of you been able to find expert help? Is there expertise you need?
+* How did you incorporate suggestions from the last sprint meeting?
+* Don't be afraid of asking specifics!
 
 Afterwards, the team plans the next Sprint and the process repeats!
 
@@ -129,10 +131,10 @@ outlines grade breakdown of the Individual Contribution:
 
 ## Individual Reflections
 
-There are two individual reflections - one in the middle of the semester and
-one at the end. They are page-long reflections that are shared directly with the
-grader one week before the check-in meeting. These written reflections are an
-opportunity to introspect. Several guiding questions are:
+There are two individual reflections - one in the middle of the semester and one
+at the end. They are half-to-one-page-long reflections that are shared directly
+with the grader one week before the check-in meeting. These written reflections
+are an opportunity to introspect. Several guiding questions are:
 
 * Strengths Thinking:
   - What strengths have I brought to the team?
@@ -145,8 +147,22 @@ opportunity to introspect. Several guiding questions are:
   - Am I currently on the right path to reach them?
   - What incremental changes can I make to get me closer to my goal?
 
-Grades are given on completion of the requisite length (nothing = 0% grade, half
-a page = 50%, and 1 page = 100%).
+Grades are given on completion of the requisite length (nothing = 0% grade,
+quarter of a page = 50%, and half page + = 100%).
+
+## Check-ins
+
+Check-ins are 30-minute meetings between individual team members and the graders.
+They provide an opportunity for team members to discuss their individual goals,
+challenges, and next steps. They are an opportunity to collectively reflect and
+plan, ensuring all team members are approaching or working towards a state of
+self actualization.
+
+Check-ins are a pass-fail grade based on attendance only. Everything said in a
+check-in is entirely confidential.
+
+The grader will have read the individual reflection before the meeting, and that
+document will serve as the starting point for the meeting.
 
 ## Evaluations
 
@@ -166,20 +182,6 @@ TODO Link to teammate evaluation survey.
 TODO
 This component is calculated based on the linked rubric. Your teammates
 responses remain confidential and are not shared with ANYONE except the grader.
-
-## Check-ins
-
-Check-ins are 30-minute meetings between individual team members and the graders.
-They provide an opportunity for team members to discuss their individual goals,
-challenges, and next steps. They are an opportunity to collectively reflect and
-plan, ensuring all team members are approaching or working towards a state of
-self actualization.
-
-Check-ins are a pass-fail grade based on attendance only. Everything said in a
-check-in is entirely confidential.
-
-The grader will have read the individual reflection before the meeting, and that
-document will serve as the starting point for the meeting.
 
 # Conclusion
 
