@@ -41,10 +41,9 @@ personal introspection.
 
 | Component       |  Grade <br> Percentage  |
 | ------------- | -----:|
-| [Sprint Meeting Attendance](#sprint-meetings)     |  20% |
-| [Sprint Reports](#sprint-reports)  | 30%  |
+| [Sprint Meetings](#sprint-meetings)/[Sprint Reports](#sprint-reports)     |  50% |
 | [Final Research Report](#final-research-report) |  15% |
-| [Symposium](#symposium) |  5% |
+| [Symposium](#symposium) |  10% |
 | [Final Presentation](#final-presentation) |  10% |
 | [Individual Component](#individual-contribution) |  15% |
 
@@ -87,7 +86,7 @@ the grader and the team.
 
 | Component       |  Grade <br> Percentage  |
 | ------------- | -----:|
-| Sprint Meeting Attendance |  40% |
+| Sprint Meeting Attendance |  30% |
 | Sprint Progress |  40% |
 | Adequate Use of GitHub Issues |  20% |
 | Grader Feedback Incorporated  |  10% |
@@ -121,10 +120,10 @@ outlines grade breakdown of the Individual Contribution:
 | Component       |  Grade <br> Percentage  |
 | ------------- | -----:|
 | Individual Reflections |  40% |
+| Check-ins  |  20% |
 | Grader Evaluation   |  10% |
 | Completed Teammate Evaluations |  10% |
 | Results of Teammate Evaluations |  20% |
-| Attended Check-ins  |  20% |
 
 ## Individual Reflections
 
