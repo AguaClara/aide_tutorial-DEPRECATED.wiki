@@ -1,32 +1,29 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-- [Learning Objectives](#learning-objectives)
-  - [Time Required](#time-required)
-  - [Technical Pre-requisites](#technical-pre-requisites)
-  - [Summary](#summary)
-  - [Terms](#terms)
-  - [Additional Notes](#additional-notes)
-- [Cloning, building and testing this package](#cloning-building-and-testing-this-package)
-- [Writing an Encouragement](#writing-an-encouragement)
-  - [Writing the Test](#writing-the-test)
-    - [Planning Your Function (Establishing Function Specifications)](#planning-your-function-establishing-function-specifications)
-    - [Writing and Running the Test](#writing-and-running-the-test)
-  - [Writing the Function](#writing-the-function)
-- [Documentation](#documentation)
-- [Pushing to Git](#pushing-to-git)
-- [TravisCI and CodeCov](#travisci-and-codecov)
-- [Conclusion](#conclusion)
+	- [Learning Objectives](#learning-objectives)
+		- [Time Required](#time-required)
+		- [Technical Pre-requisites](#technical-pre-requisites)
+		- [Summary](#summary)
+		- [Terms](#terms)
+		- [Additional Notes](#additional-notes)
+	- [Cloning, building and testing this package](#cloning-building-and-testing-this-package)
+	- [Writing an Encouragement](#writing-an-encouragement)
+		- [Writing the Test](#writing-the-test)
+			- [Planning Your Function (Establishing Function Specifications)](#planning-your-function-establishing-function-specifications)
+			- [Time-Tracking Setup](#time-tracking-setup)
+			- [Writing and Running the Test](#writing-and-running-the-test)
+		- [Writing the Function](#writing-the-function)
+	- [Documentation](#documentation)
+	- [Pushing to Git](#pushing-to-git)
+	- [TravisCI and CodeCov](#travisci-and-codecov)
+	- [Conclusion](#conclusion)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-
+<!-- /TOC -->
 
 ## Learning Objectives
 
 ### Time Required
-This tutorial is designed to take about an hour. However, this can vary greatly depending on how much you read in the linked docs, how much you play around with the various tools, and how much prior coding experience you have. 
+This tutorial is designed to take about an hour. However, this can vary greatly depending on how much you read in the linked docs, how much you play around with the various tools, and how much prior coding experience you have.
 
 ### Technical Pre-requisites
 * [git](https://desktop.github.com/) installed (either Desktop or git bash)
@@ -67,7 +64,7 @@ Now it's time to write your first encouragement function! Writing code can be fr
 from aide_tutorial import encouragements as enc
 enc.ethan92429()
 ```
-And see what comes out. 
+And see what comes out.
 
 ### Writing the Test
 The first step of any code development is to write your test case. If you're wondering why, read about [Test Driven Development (TDD)](https://en.wikipedia.org/wiki/Test-driven_development) (in summary, it makes you a better and faster programmer). As you might be thinking, in order to write the test, you need to plan what the function will do - specifically what the parameters are and what it will return. Let's plan.
@@ -114,9 +111,9 @@ def funky(a,b):
 ```
 
 ## Pushing to Git
-Once you're satisfied with your code, your tests pass, and you're feeling encouraged, it's time to submit the code. 
+Once you're satisfied with your code, your tests pass, and you're feeling encouraged, it's time to submit the code.
 
-In summary, AIDE uses a feature-branch -> version-branch -> master-branch progression. It is a slightly simpler version of the Git branching strategy recommended [here.](http://nvie.com/posts/a-successful-git-branching-model/) This means that first something (a feature or a hotfix) is introduced into a new branch. Only when the author is convinced that the feature is ready to integrate into the next version of production code, they submit a pull request to the next version branch. When AIDE is ready to deliver the next version of production code, the administrators will submit the version branch for a merge, and only after extensive testing and review, will merge into the master branch and update the various other code distribution avenues. For complete details, see the wiki page: "Tutorial: Shipping Out Production" 
+In summary, AIDE uses a feature-branch -> version-branch -> master-branch progression. It is a slightly simpler version of the Git branching strategy recommended [here.](http://nvie.com/posts/a-successful-git-branching-model/) This means that first something (a feature or a hotfix) is introduced into a new branch. Only when the author is convinced that the feature is ready to integrate into the next version of production code, they submit a pull request to the next version branch. When AIDE is ready to deliver the next version of production code, the administrators will submit the version branch for a merge, and only after extensive testing and review, will merge into the master branch and update the various other code distribution avenues. For complete details, see the wiki page: "Tutorial: Shipping Out Production"
 
 For this tutorial, you will just need to push your code to the encouragements feature branch. To do this, you'll need to ensure you're on the encouragements branch. If `git status` reveals you are on master, switch to encouragements with:
 ```
@@ -131,13 +128,13 @@ git push
 If you are new to Git, this may be a bit overwhelming. Please ask for help in issues and we'll respond quickly. A good starting point for a high-level understanding of Git is [here.](https://www.sbf5.com/~cduan/technical/git/) Its quite possible that someone else has updated the remote version of the encouragements branch and git will ask you to pull the new version. If this is the case, you might have to [resolve a merge conflict.](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/)
 
 ## TravisCI and CodeCov
-Once you push to the encouragements branch, you should be able to check up on whether the build passed and if the tests fully cover aide_tutorial in [TravisCI](https://travis-ci.org/AguaClara/aide_tutorial/branches) and [CodeCov,](https://codecov.io/gh/AguaClara/aide_tutorial/branches) respectively. 
+Once you push to the encouragements branch, you should be able to check up on whether the build passed and if the tests fully cover aide_tutorial in [TravisCI](https://travis-ci.org/AguaClara/aide_tutorial/branches) and [CodeCov,](https://codecov.io/gh/AguaClara/aide_tutorial/branches) respectively.
 
-**TravisCI** builds your package and runs the test cases in many different environments to make sure that your build will work wherever it needs to, across multiple systems. If all the builds pass, it is highly likely your code will work in many different systems, and signifies to the code reviewers that nothing is broken. 
+**TravisCI** builds your package and runs the test cases in many different environments to make sure that your build will work wherever it needs to, across multiple systems. If all the builds pass, it is highly likely your code will work in many different systems, and signifies to the code reviewers that nothing is broken.
 
-**CodeCov** ensures that all functions and classes are fully covered by your unittests. CodeCov enforces that we are practicing good test driven development. 
+**CodeCov** ensures that all functions and classes are fully covered by your unittests. CodeCov enforces that we are practicing good test driven development.
 
-If both TravisCI and CodeCov suggest the updated encouragements branch is passing and covered, you've successfully completed the tutorial! 
+If both TravisCI and CodeCov suggest the updated encouragements branch is passing and covered, you've successfully completed the tutorial!
 
 ## Conclusion
 Although the process to submit production code can seem long and arduous, it is necessary to maintain code quality. After a few contributions, I'm hoping you'll come to appreciate the various checks and safeguards that a development strategy like this imposes. If you have any recommendations, errors or comments about this tutorial, please write an issue in the aide_tutorial issues tracker. Now, have some cake from Susie.
@@ -186,5 +183,3 @@ Although the process to submit production code can seem long and arduous, it is 
                                    %%%%%
                                 .,%%%%%%%,.
                            ,%%%%%%%%%%%%%%%%%%%,
-
-
