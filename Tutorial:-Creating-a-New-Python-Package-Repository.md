@@ -58,6 +58,9 @@ E:/Users/Ethan/AguaClara/AIDE/aide_tutorial$yo python-lib
 # Change GitLab to GitHub
 This library only uses GitLab, so we need to change all instances of GitLab to GitHub. This can be done easily with sublime or any powerful text editor. Now ensure that all links in README.md and CONTRIBUTING.md work. 
 
+# Finish up with python-lib
+Do all the things mentioned within the python-lib readme [here](https://www.npmjs.com/package/generator-python-lib), but make sure to make the virtual environment with conda as mentioned below. 
+
 # Ensure CodeCov and Travis-CI know about your repo and you're authorized to push
 ## CodeCov 
 CodeCov is used to ensure our code is properly covered by tests. This is how we ensure code quality. You'll need to sign up for CodeCov with your github sign-in, and then install locally and set your usage token like [this](https://github.com/codecov/codecov-python/blob/master/README.md#usage). 
