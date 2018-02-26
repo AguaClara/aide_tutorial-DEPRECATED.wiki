@@ -61,7 +61,7 @@ E:/Users/Ethan/AguaClara/AIDE/aide_tutorial$yo python-lib
 ```
 
 # Change GitLab to GitHub
-This library only uses GitLab, so we need to change all instances of GitLab to GitHub. This can be done easily with sublime or any powerful text editor. Now ensure that all links in README.md and CONTRIBUTING.md work. 
+This library only uses GitLab, so we need to change all instances of GitLab to GitHub. This can be done easily with sublime or any powerful text editor. If you are using Atom, you can open the folder and type `CTRL+SHIFT+f`, which will allow you to find and replace all instances of 'gitlab' with 'github'. Now ensure that all links in README.md and CONTRIBUTING.md work. 
 
 # Finish up with python-lib
 Do all the things mentioned within the python-lib readme [here](https://www.npmjs.com/package/generator-python-lib), but make sure to make the virtual environment with conda as mentioned below. 
