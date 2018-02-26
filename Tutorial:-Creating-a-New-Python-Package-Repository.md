@@ -17,7 +17,9 @@
 Make a new (empty) repo under the desired organization and clone into that repo on your own machine. Now cd into the repo for the next step. 
 
 # Scaffold the Folder Structure
-Begin by installing [Node.js and NPM](https://docs.npmjs.com/getting-started/installing-node) if you do not already have them installed. If you do, be sure to update them with the command `npm i -g npm`. We use [python-lib-generator](https://www.npmjs.com/package/generator-python-lib) (4.0.16 used last) to make the initial folder structure for the empty Python Package (following instructions based on the [generator's page](https://www.npmjs.com/package/generator-python-lib)). Begin by installing Yeoman (which will run the generator) with `npm i -g yo`. Then download the generator for Yeoman with NPM globally using `npm install -g generator-python-lib`.
+Begin by installing [Node.js and NPM](https://docs.npmjs.com/getting-started/installing-node) if you do not already have them installed. If you do, be sure to update them with the command `npm i -g npm`. We use [python-lib-generator](https://www.npmjs.com/package/generator-python-lib) (4.0.16 used last) to make the initial folder structure for the empty Python Package (following instructions based on the [generator's page](https://www.npmjs.com/package/generator-python-lib)). 
+
+Begin by installing Yeoman (which will run the generator) with `npm i -g yo`. Then download the generator for Yeoman with NPM globally using `npm install -g generator-python-lib`.
 
 To generate the empty scaffold, run `yo python-lib` within your local repository. Before running the generator, the repository should be empty. Here's a summary of the options that I used and should generally be used when creating a Python package repository for the AguaClara Team:
 ```
