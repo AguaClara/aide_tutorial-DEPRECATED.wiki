@@ -14,12 +14,12 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Setup the Git Repo
-Make a new repo under the desired organization and clone into that repo on your own machine. Now cd into the repo for the next step. 
+Make a new (empty) repo under the desired organization and clone into that repo on your own machine. Now cd into the repo for the next step. 
 
 # Scaffold the Folder Structure
 Begin by installing [Node.js and npm](https://docs.npmjs.com/getting-started/installing-node) if you do not already have them installed. If you do, be sure to update them with the command `npm i -g npm`. Once you have npm, you'll also want to install [yarn](https://www.google.com/url?q=https://www.npmjs.com/package/yarn&sa=D&source=hangouts&ust=1519750729004000&usg=AFQjCNEtRLQvJ8fCg0RMBgw7sGfTlrjlsw), using the command `npm i -g yarn`.
 
-We use [python-lib-generator](https://www.npmjs.com/package/generator-python-lib) (4.0.16 used last) to make the initial folder structure for the empty Python Package. Download with NPM globally, and follow the instructions on the [linked NPM](https://www.npmjs.com/package/generator-python-lib) page to generate the empty scaffold. However, the recommendation to use `yarn global add generator-python-lib` may be better replaced with `npm install -g generator-python-lib`. Here's a summary of the options that I used and should generally be used when creating a Python package repository for the AguaClara Team:
+We use [python-lib-generator](https://www.npmjs.com/package/generator-python-lib) (4.0.16 used last) to make the initial folder structure for the empty Python Package. Download with NPM globally, and follow the instructions on the [linked NPM](https://www.npmjs.com/package/generator-python-lib) page to generate the empty scaffold. However, the recommendation to use `yarn global add generator-python-lib` may be better replaced with `npm install -g generator-python-lib`. Before running the generator, the repository should be empty. Here's a summary of the options that I used and should generally be used when creating a Python package repository for the AguaClara Team:
 ```
 E:/Users/Ethan/AguaClara/AIDE/aide_tutorial$yo python-lib          
 
