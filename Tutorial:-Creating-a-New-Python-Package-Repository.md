@@ -17,9 +17,9 @@
 Make a new (empty) repo under the desired organization and clone into that repo on your own machine. Now cd into the repo for the next step. 
 
 # Scaffold the Folder Structure
-Begin by installing [Node.js and npm](https://docs.npmjs.com/getting-started/installing-node) if you do not already have them installed. If you do, be sure to update them with the command `npm i -g npm`. Once you have npm, you'll also want to install [yarn](https://www.google.com/url?q=https://www.npmjs.com/package/yarn&sa=D&source=hangouts&ust=1519750729004000&usg=AFQjCNEtRLQvJ8fCg0RMBgw7sGfTlrjlsw), using the command `npm i -g yarn`.
+Begin by installing [Node.js and NPM](https://docs.npmjs.com/getting-started/installing-node) if you do not already have them installed. If you do, be sure to update them with the command `npm i -g npm`. We use [python-lib-generator](https://www.npmjs.com/package/generator-python-lib) (4.0.16 used last) to make the initial folder structure for the empty Python Package (following instructions based on the [generator's page](https://www.npmjs.com/package/generator-python-lib)). Begin by installing Yeoman (which will run the generator) with `npm i -g yo`. Then download the generator for Yeoman with NPM globally using `npm install -g generator-python-lib`.
 
-We use [python-lib-generator](https://www.npmjs.com/package/generator-python-lib) (4.0.16 used last) to make the initial folder structure for the empty Python Package. Download with NPM globally, and follow the instructions on the [linked NPM](https://www.npmjs.com/package/generator-python-lib) page to generate the empty scaffold. However, the recommendation to use `yarn global add generator-python-lib` may be better replaced with `npm install -g generator-python-lib`. Before running the generator, the repository should be empty. Here's a summary of the options that I used and should generally be used when creating a Python package repository for the AguaClara Team:
+To generate the empty scaffold, run `yo python-lib` within your local repository. Before running the generator, the repository should be empty. Here's a summary of the options that I used and should generally be used when creating a Python package repository for the AguaClara Team:
 ```
 E:/Users/Ethan/AguaClara/AIDE/aide_tutorial$yo python-lib          
 
@@ -57,6 +57,7 @@ E:/Users/Ethan/AguaClara/AIDE/aide_tutorial$yo python-lib
    create tests/__init__.py
    create LICENSE
 ```
+
 # Change GitLab to GitHub
 This library only uses GitLab, so we need to change all instances of GitLab to GitHub. This can be done easily with sublime or any powerful text editor. Now ensure that all links in README.md and CONTRIBUTING.md work. 
 
