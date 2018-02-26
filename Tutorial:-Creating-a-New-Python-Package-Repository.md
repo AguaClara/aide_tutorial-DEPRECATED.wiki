@@ -109,3 +109,6 @@ Now you should see some additional rst files in your doc folder. Modify those as
 
 # Final Test
 Once your confident all the tests have passed, make a new v0.0.0 branch and push your first commit to this branch. Check that travisCI and CodeCov have started testing and analyzing, respectively. 
+
+# Upload to Pip
+To upload the code to pip so it is available with a `pip install` command, see [here](http://peterdowns.com/posts/first-time-with-pypi.html)
