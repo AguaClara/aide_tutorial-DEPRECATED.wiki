@@ -64,9 +64,9 @@ E:/Users/Ethan/AguaClara/AIDE/aide_tutorial$yo python-lib
 This library only uses GitLab, so we need to change all instances of GitLab to GitHub. This can be done easily with sublime or any powerful text editor. If you are using Atom, you can open the folder and type `CTRL+SHIFT+f`, which will allow you to find and replace all instances of 'gitlab' with 'github'. Now ensure that all links in README.md and CONTRIBUTING.md work. 
 
 # Set the repository's dependencies
-Within your repository, there should be a file called `setup.py`. Within `setup` in the file, there should be a variable called `install_requires` that is equal to a blank list. You should populate this list as shown [here](http://python-packaging-user-guide.readthedocs.io/requirements/), including bounds on versions if you are aware of version compatibility issues. An example from aide_design is:
+Within your repository, there should be a file called `setup.py`. Within `setup` in the file, there should be a variable called `install_requires` that is equal to a blank list. You should populate this list as shown [here](http://python-packaging-user-guide.readthedocs.io/requirements/), including bounds on versions if you are aware of version compatibility issues. Since requirements are pulled recursively, good place to start would be:
 ```python
-install_requires=['pint','numpy','pandas','matplotlib']
+install_requires=['aide_design']
 ```  
 
 # Ensure CodeCov and Travis CI know about your repo and you're authorized to push
