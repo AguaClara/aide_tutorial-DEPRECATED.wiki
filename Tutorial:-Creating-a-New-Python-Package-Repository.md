@@ -194,6 +194,9 @@ sphinx-apidoc -o docs/ <your_inner_package_directory>
 ```
 Now you should see some additional rst files in your doc folder. Modify those as you see fit. To build the documentation locally, run the make file in docs with `make html` and sphinx will build your documentation. Note that when you push, ReadTheDocs will also use Sphinx to generate the same documentation [here.](http://aide-tutorial.readthedocs.io/)
 
+# Create Test Files
+Within the `tests` directory of your repository, you will want to write tests for your code. Information on this can be found [here](http://docs.python-guide.org/en/latest/writing/tests/).
+
 # Final Test
 Once your confident all the tests have passed, make a new v0.0.0 branch and push your first commit to this branch. Check that travisCI and CodeCov have started testing and analyzing, respectively. 
 
