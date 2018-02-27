@@ -89,7 +89,7 @@ python setup.py test
 ```
 Now continue following the python-lib-generator from [here](https://gitlab.com/hyper-expanse/generator-python-lib/blob/master/README.md#L79)
 # Auto Documentation
-You'll want to install Sphinx into the repository (if you need to install sphinx onto your machine, go [here](http://www.sphinx-doc.org/stable/install.html).) Do this by running:
+You'll want to install Sphinx into the repository (This is installed when you run generator-python-lib, but if you need to install sphinx onto your machine, go [here](http://www.sphinx-doc.org/stable/install.html).) Do this by running:
 ```
 sphinx-quickstart
 ```
