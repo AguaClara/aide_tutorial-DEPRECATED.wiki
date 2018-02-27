@@ -94,7 +94,20 @@ You'll want to install Sphinx into the repository (This is installed when you ru
 ```
 sphinx-quickstart
 ```
-Once run, Sphinx will give you many options for the documentation. In general, I recommend choosing the default values (hit Enter) in most cases, but adding the extensions `autodoc`, `doctest`, `intersphinx`, `todo`, `coverage`, `imgmath`, `ifconfig`, and `viewcode`. You can add additional extensions later, if you don't choose them now. I also recommend using AguaClara for the author name. A sample of what you will see is given below:
+Once run, Sphinx will give you many options for the documentation. In general, I recommend choosing the default values (hit Enter) in most cases, but adding the extensions `autodoc`, `doctest`, `intersphinx`, `todo`, `coverage`, `imgmath`, `ifconfig`, and `viewcode`. 
+```
+extensions = [
+    'sphinx.ext.autodoc',
+    'sphinx.ext.doctest',
+    'sphinx.ext.intersphinx',
+    'sphinx.ext.todo',
+    'sphinx.ext.coverage',
+    'sphinx.ext.imgmath',
+    'sphinx.ext.ifconfig',
+    'sphinx.ext.viewcode',
+]
+```
+You can add additional extensions later, if you don't choose them now. I also recommend using AguaClara for the author name. A sample of what you will see is given below:
 ```
 Welcome to the Sphinx 1.6.3 quickstart utility.
 
