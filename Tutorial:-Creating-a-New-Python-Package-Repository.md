@@ -63,8 +63,11 @@ E:/Users/Ethan/AguaClara/AIDE/aide_tutorial$yo python-lib
 # Change GitLab to GitHub
 This library only uses GitLab, so we need to change all instances of GitLab to GitHub. This can be done easily with sublime or any powerful text editor. If you are using Atom, you can open the folder and type `CTRL+SHIFT+f`, which will allow you to find and replace all instances of 'gitlab' with 'github'. Now ensure that all links in README.md and CONTRIBUTING.md work. 
 
-# Finish up with python-lib
-Do all the things mentioned within the python-lib readme [here](https://www.npmjs.com/package/generator-python-lib), but make sure to make the virtual environment with conda as mentioned below. 
+# Set the repository's dependencies
+Within your repository, there should be a file called `setup.py`. Within `setup` in the file, there should be a variable called `install_requires` that is equal to a blank list. You should populate this list as shown [here](http://python-packaging-user-guide.readthedocs.io/requirements/), including bounds on versions if you are aware of version compatibility issues. An example from aide_design is:
+```python
+install_requires=['pint','numpy','pandas','matplotlib']
+```  
 
 # Ensure CodeCov and Travis CI know about your repo and you're authorized to push
 CodeCov and Travis CI are extensions to GitHub, and you can join them by logging into them through GitHub. You will need permissions on GitHub in order to use these features on a repository.
@@ -185,7 +188,7 @@ Creating file docs\make.bat.
 
 Finished: An initial directory structure has been created.
 ``` 
-Other than that, I use all the default values in sphinx-quickstart. To auto-generate documentation for all modules and submodules, go to the root directory and run:
+Other than that, I use all the default values in sphinx-quickstart. To auto-generate documentation for all modules and submodules, go to the root directory of your repository and run:
 ```
 sphinx-apidoc -o docs/ <your_inner_package_directory>
 ```
