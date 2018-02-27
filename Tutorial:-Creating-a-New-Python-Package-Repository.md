@@ -66,11 +66,12 @@ This library only uses GitLab, so we need to change all instances of GitLab to G
 # Finish up with python-lib
 Do all the things mentioned within the python-lib readme [here](https://www.npmjs.com/package/generator-python-lib), but make sure to make the virtual environment with conda as mentioned below. 
 
-# Ensure CodeCov and Travis-CI know about your repo and you're authorized to push
+# Ensure CodeCov and Travis CI know about your repo and you're authorized to push
+CodeCov and Travis CI are extensions to GitHub, and you can join them by logging into them through GitHub. You will need permissions on GitHub in order to use these features on a repository.
 ## CodeCov 
-CodeCov is used to ensure our code is properly covered by tests. This is how we ensure code quality. You'll need to sign up for CodeCov with your github sign-in, and then install locally and set your usage token like [this](https://github.com/codecov/codecov-python/blob/master/README.md#usage). 
+CodeCov is used to ensure our code is properly covered by tests. This is how we ensure code quality. You'll need to sign up for CodeCov with your github sign-in, and then install locally and set the usage token you're given for your repository like [this](https://github.com/codecov/codecov-python/blob/master/README.md#usage). 
 ## TravisCI
-TravisCI (Continuous Integration) automatically runs tests on a remote machine anytime a pull request is made, and then submits the result of the tests as a comment to the pull request, thus ensuring code quality before a push is made to production.
+Travis CI (Continuous Integration) automatically runs tests on a remote machine anytime a pull request is made, and then submits the result of the tests as a comment to the pull request, thus ensuring code quality before a push is made to production. Within Travis CI, you will need to flick the repository switch on for the repository. Be sure to search for the repository under the AguaClara organization rather than your personal account.
 
 # Create virtual environment
 You should have a virtual environment for each python package you're developing on to ensure you are using the correct dependency versions and to isolate your package. You can either use Conda or Pip. We use Conda. 
