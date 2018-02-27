@@ -107,7 +107,7 @@ extensions = [
     'sphinx.ext.viewcode',
 ]
 ```
-You can add additional extensions later, if you don't choose them now. I also recommend using AguaClara for the author name. A sample of what you will see is given below:
+You can add additional extensions later, if you don't choose them now. I also recommend using AguaClara for the author name. A sample of what you will see when you run `sphinx-quickstart` is given below:
 ```
 Welcome to the Sphinx 1.6.3 quickstart utility.
 
