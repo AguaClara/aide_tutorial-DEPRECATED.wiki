@@ -200,5 +200,5 @@ Within the `tests` directory of your repository, you will want to write tests fo
 # Final Test
 Once your confident all the tests have passed, make a new v0.0.0 branch and push your first commit to this branch. Check that travisCI and CodeCov have started testing and analyzing, respectively. 
 
-# Upload to Pip
-To upload the code to pip so it is available with a `pip install` command, see [here](http://peterdowns.com/posts/first-time-with-pypi.html)
+# Upload to pip
+To upload the code to pip so it is available with a `pip install` command, see [here](http://peterdowns.com/posts/first-time-with-pypi.html). These instructions are slightly out of date, so refer to this [page](https://packaging.python.org/guides/migrating-to-pypi-org/#uploading) for details. Essentially, specifying the repository variables in your .pypirc is unnecessary (the instructions will point to a legacy system). Also, the registration step for both pypitest and pypi is now unnecessary, just upload directly. Be sure to register for an account on both pypitest and pypi, even though they look very similar (it's not a bad idea to use the same username/password for both in this case to avoid confusion).
